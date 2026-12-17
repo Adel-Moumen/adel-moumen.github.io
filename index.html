@@ -1,74 +1,99 @@
 <!DOCTYPE html>
-<html dir="ltr" lang="en-US">
+<html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Adel Moumen</title>
-<meta name="description" content="Adel Moumen — Speech & Language Modelling, SpeechBrain, multilingual SLMs"/>
-<link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Adel Moumen</title>
+  <meta name="description" content="Adel Moumen — PhD student at the University of Cambridge working on speech and language modelling, and core maintainer of SpeechBrain." />
+  <link rel="stylesheet" href="styles.css" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 </head>
 <body>
-<div id="body-container">
-  <div id="header">
-    <h1 id="site-title"><a href="#" rel="home"><span>Adel Moumen</span></a></h1>
-    <h2 id="site-description"><span>PhD student in Information Engineering</span></h2>
-  </div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <div id="content">
-    <div id="columns-wrap">
-      <!-- LEFT COLUMN -->
-      <div id="col-left" class="column">
-        <p><a href="#"><img class="alignleft" src="assets/pp-2025.jpeg" alt="Adel Moumen portrait" width="206" /></a></p>
-        <!-- <p><a href="#" target="_blank" rel="noopener noreferrer">CV</a> and <a href="#bio">BIO</a></p> -->
-        <p>University of Cambridge<br/>
-        Department of Engineering<br/>
-        Cambridge, UK</p>
-        <p style="text-align: left;">
-          <a href="https://drive.google.com/file/d/18SDtzpEIVxGL3upXMewCorVCcVjQr8Mu/view?usp=sharing" rel="noopener">CV</a><br>
-          <a href="https://github.com/Adel-Moumen" rel="noopener">GitHub</a><br>
-          <a href="https://scholar.google.com/citations?user=SOks-o4AAAAJ&hl=en" rel="noopener">Google Scholar</a><br>
-          <a href="https://www.linkedin.com/in/adel-moumen/" rel="noopener">LinkedIn</a>
-        </p>
-        <p>am3303 [at] cam.ac.uk</p>
-      </div>
+  <div class="page">
+    <header class="site-header">
+      <h1>Adel Moumen</h1>
+      <p class="site-description">PhD student in Information Engineering</p>
+    </header>
 
-      <!-- RIGHT COLUMN -->
-      <div id="col-right" class="column">
-        <p id="bio"><strong class="section">ABOUT ME</strong></p>
-        <p>
-I am a 25-year-old second-year PhD student at the <b>University of Cambridge</b>, supervised by Prof. Phil Woodland. I recently completed a six-month internship at <b>Apple Machine Learning Research</b> in Copenhagen. I am also an associate researcher at the <b>Laboratoire Informatique d’Avignon (LIA)</b>. Alongside my research, I lead core development efforts for <b><a href="https://speechbrain.github.io">SpeechBrain</a></b>, an all-in-one, open-source, PyTorch-based speech processing toolkit with over 12,000 stars on GitHub.
-          
-        </p>
+    <div class="layout">
+      <aside class="profile" aria-label="Profile and contact information">
+        <img class="portrait" src="assets/pp-2025.jpeg" alt="Adel Moumen" width="206" height="206" />
 
-        <p><strong class="section">RESEARCH INTERESTS</strong></p>
-        <p>
-My research focuses on <b>speech-to-speech systems</b> that natively understand and generate speech. The long-term vision is to develop <b>fully speech-native agents capable of robust dialogue, reasoning, and paralinguistic expressivity</b>—systems that could pass a 'Speech Turing Test' and approach the seamless, emotionally intelligent interaction depicted in 'Her.'</p>
+        <div class="profile-details">
+          <p class="affiliation">
+            <strong>University of Cambridge</strong><br />
+            Department of Engineering<br />
+            <span class="muted">Cambridge, UK</span>
+          </p>
 
-        <p><strong class="section">OPEN SOURCE</strong></p>
-<p>
-I serve as a core maintainer of <strong>SpeechBrain</strong>, an open-source toolkit for speech processing research, where I contribute to its core development. My responsibilities include reviewing pull requests, addressing technical issues, and facilitating discussions within the research community. Currently, I focus on integrating Speech Language Model capabilities and maintaining the training infrastructure, with particular emphasis on distributed training workflows.
-</p>
-<p>
-I also maintain a <strong>CUDA implementation of Li-GRU and SLi-GRU</strong>, hardware-efficient recurrent architectures that achieve strong RNN performance on ASR while offering significant speed improvements. This implementation provides researchers with an optimized CUDA/C++ backend with PyTorch bindings and torch.autograd support, enabling seamless integration into PyTorch codebases.
-</p>
-        <p><strong class="section">PUBLICATIONS</strong></p>
-        <ul>
-          <li>Scaling Laws for Speech-Only Language Models. Preprint. [<a href="https://arxiv.org/pdf/2612.24604v1">preprint</a>]</li>
-          <li>Measuring the Redundancy of Decoder Layers in SpeechLLMs <em>Interspeech 2026</em> (accepted!). Preprint. [<a href="https://arxiv.org/pdf/2603.05121">preprint</a>]</li>
-          <li>Cross‑Lingual Interleaving for Spoken Language Models. <em>ICASSP 2026</em> (accepted!). Preprint. [<a href="https://arxiv.org/pdf/2512.01865">preprint</a>]</li>
-          <li>Text-speech language models with improved cross-modal transfer by aligning abstraction levels. Preprint. [<a href="https://arxiv.org/pdf/2503.06211">preprint</a>]</li>
-          <li>Discrete Audio Tokens: More Than a Survey! <em>TMLR 2025</em> [<a href="https://arxiv.org/pdf/2506.10274?">preprint</a>]</li>
-          <li>Open-source conversational ai with speechbrain 1.0. <em>JMLR 2024</em> [<a href="https://www.jmlr.org/papers/volume25/24-0991/24-0991.pdf">preprint</a>]</li>
-          <li>Stabilising and accelerating light gated recurrent units for automatic speech recognition. <em>ICASSP 2023</em> [<a href="https://arxiv.org/pdf/2302.10144">preprint</a>]</li>
-        </ul>
+          <nav aria-label="Professional profiles">
+            <ul class="profile-links" role="list">
+              <li><a href="https://drive.google.com/file/d/18SDtzpEIVxGL3upXMewCorVCcVjQr8Mu/view?usp=sharing">CV</a></li>
+              <li><a href="https://github.com/Adel-Moumen">GitHub</a></li>
+              <li><a href="https://scholar.google.com/citations?user=SOks-o4AAAAJ&amp;hl=en">Google Scholar</a></li>
+              <li><a href="https://www.linkedin.com/in/adel-moumen/">LinkedIn</a></li>
+            </ul>
+          </nav>
 
-        <p class="muted">For a more complete list: <a href="https://scholar.google.com/citations?user=SOks-o4AAAAJ&hl=en">Google Scholar</a>.</p>
+          <p class="email">am3303 [at] cam.ac.uk</p>
+        </div>
+      </aside>
 
-      </div>
-      <div class="clearfix"></div>
+      <main id="main-content" tabindex="-1">
+        <section id="bio" aria-labelledby="about-heading">
+          <h2 id="about-heading">About me</h2>
+          <p>I am a PhD student at the <strong>University of Cambridge</strong>, supervised by Prof. Phil Woodland. I expect to submit my thesis in 2026. I completed a six-month internship at <strong>Apple Machine Learning Research</strong> in Copenhagen. I am also an associate researcher at the Laboratoire Informatique d’Avignon (LIA). Alongside my research, I lead core development efforts for <a href="https://speechbrain.github.io">SpeechBrain</a>, an all-in-one, open-source, PyTorch-based speech processing toolkit with over 12,000 stars on GitHub.</p>
+        </section>
+
+        <section aria-labelledby="research-heading">
+          <h2 id="research-heading">Research interests</h2>
+          <p>My research focuses on <strong>speech-to-speech systems</strong> that natively understand and generate speech. The long-term vision is to develop fully speech-native agents capable of robust dialogue, reasoning, and paralinguistic expressivity—systems that could pass a “Speech Turing Test” and approach the seamless, emotionally intelligent interaction depicted in <em>Her</em>.</p>
+        </section>
+
+        <section aria-labelledby="open-source-heading">
+          <h2 id="open-source-heading">Open source</h2>
+          <p>I serve as a core maintainer of <strong>SpeechBrain</strong>, an open-source toolkit for speech processing research, where I contribute to its core development. My responsibilities include reviewing pull requests, addressing technical issues, and facilitating discussions within the research community. Currently, I focus on integrating Speech Language Model capabilities and maintaining the training infrastructure, with particular emphasis on distributed training workflows.</p>
+          <p>I also maintain a <strong>CUDA implementation of Li-GRU and SLi-GRU</strong>, hardware-efficient recurrent architectures that achieve strong RNN performance on ASR while offering significant speed improvements. This implementation provides researchers with an optimized CUDA/C++ backend with PyTorch bindings and torch.autograd support, enabling seamless integration into PyTorch codebases.</p>
+        </section>
+
+        <section aria-labelledby="publications-heading">
+          <h2 id="publications-heading">Selected publications</h2>
+          <ul class="publications" role="list">
+            <li>
+              <a class="paper-title" href="https://arxiv.org/pdf/2612.24604v1">Scaling Laws for Speech-Only Language Models</a>
+              <span class="paper-details">Preprint</span>
+            </li>
+            <li>
+              <a class="paper-title" href="https://arxiv.org/pdf/2603.05121">Measuring the Redundancy of Decoder Layers in SpeechLLMs</a>
+              <span class="paper-details">Interspeech 2026 · Accepted · Preprint</span>
+            </li>
+            <li>
+              <a class="paper-title" href="https://arxiv.org/pdf/2512.01865">Cross-Lingual Interleaving for Spoken Language Models</a>
+              <span class="paper-details">ICASSP 2026 · Accepted · Preprint</span>
+            </li>
+            <li>
+              <a class="paper-title" href="https://arxiv.org/pdf/2503.06211">Text-speech language models with improved cross-modal transfer by aligning abstraction levels</a>
+              <span class="paper-details">Preprint</span>
+            </li>
+            <li>
+              <a class="paper-title" href="https://arxiv.org/pdf/2506.10274">Discrete Audio Tokens: More Than a Survey!</a>
+              <span class="paper-details">TMLR 2025 · Preprint</span>
+            </li>
+            <li>
+              <a class="paper-title" href="https://www.jmlr.org/papers/volume25/24-0991/24-0991.pdf">Open-source conversational AI with SpeechBrain 1.0</a>
+              <span class="paper-details">JMLR 2024 · Paper</span>
+            </li>
+            <li>
+              <a class="paper-title" href="https://arxiv.org/pdf/2302.10144">Stabilising and accelerating light gated recurrent units for automatic speech recognition</a>
+              <span class="paper-details">ICASSP 2023 · Preprint</span>
+            </li>
+          </ul>
+          <p class="more-publications">For a complete list, see <a href="https://scholar.google.com/citations?user=SOks-o4AAAAJ&amp;hl=en">Google Scholar</a>.</p>
+        </section>
+      </main>
     </div>
   </div>
-</div>
 </body>
 </html>
