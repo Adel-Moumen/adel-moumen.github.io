@@ -1,10 +1,35 @@
+/* Latin Modern font license and attribution: assets/fonts/ */
+@font-face {
+  font-family: "Latin Modern";
+  src: url("assets/fonts/LM-regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Latin Modern";
+  src: url("assets/fonts/LM-bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Latin Modern";
+  src: url("assets/fonts/LM-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light;
   --text: #252a2d;
   --muted: #59636a;
   --accent: #216b86;
   --rule: #e0e5e7;
-  --sans: Arial, Helvetica, sans-serif;
+  --font: "Latin Modern", Georgia, "Times New Roman", serif;
 }
 
 * {
@@ -15,9 +40,9 @@ body {
   margin: 0;
   background: #fff;
   color: var(--text);
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 17px;
-  line-height: 1.7;
+  font-family: var(--font);
+  font-size: 19px;
+  line-height: 1.65;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -37,25 +62,10 @@ a:focus-visible {
   border-radius: 2px;
 }
 
-.skip-link {
-  position: absolute;
-  top: 12px;
-  left: 12px;
-  z-index: 1;
-  padding: 8px 14px;
-  transform: translateY(calc(-100% - 16px));
-  background: #fff;
-  font-family: var(--sans);
-}
-
-.skip-link:focus {
-  transform: translateY(0);
-}
-
 .page {
-  max-width: 1032px;
+  max-width: 1036px;
   margin: 0 auto;
-  padding: 48px 28px 80px;
+  padding: 28px 18px 64px;
 }
 
 .site-header {
@@ -66,28 +76,28 @@ a:focus-visible {
 
 h1 {
   margin: 0;
-  font-family: var(--sans);
+  font-family: var(--font);
   font-size: clamp(32px, 5vw, 42px);
   line-height: 1.15;
-  letter-spacing: -0.035em;
+  letter-spacing: 0;
 }
 
 .site-description {
   margin: 10px 0 0;
   color: var(--muted);
-  font-size: 17px;
+  font-size: 18px;
 }
 
 .layout {
   display: grid;
-  grid-template-columns: 206px minmax(0, 1fr);
-  gap: 52px;
+  grid-template-columns: minmax(0, 22.71%) minmax(0, 1fr);
+  gap: 3%;
   align-items: start;
 }
 
 .profile {
-  font-family: var(--sans);
-  font-size: 14px;
+  font-family: var(--font);
+  font-size: 16px;
   line-height: 1.7;
 }
 
@@ -133,11 +143,11 @@ section + section {
 
 h2 {
   margin: 0 0 12px;
-  font-family: var(--sans);
-  font-size: 15px;
+  font-family: var(--font);
+  font-size: 18px;
   font-weight: 700;
   line-height: 1.5;
-  letter-spacing: 0.025em;
+  letter-spacing: 0;
 }
 
 p {
@@ -182,15 +192,15 @@ section > :last-child {
   display: block;
   margin-top: 4px;
   color: var(--muted);
-  font-family: var(--sans);
-  font-size: 13px;
+  font-family: var(--font);
+  font-size: 15px;
   line-height: 1.6;
 }
 
 .more-publications {
   margin-top: 18px;
   color: var(--muted);
-  font-size: 15px;
+  font-size: 17px;
 }
 
 @media (max-width: 760px) {
